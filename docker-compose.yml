@@ -3,6 +3,7 @@
 # Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
 # Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
 # Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
+# Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
 services:
   db:
     image: pgvector/pgvector:pg16
