@@ -1,6 +1,7 @@
 # One command to run everything:  docker compose up --build
 # Then open http://localhost:8000 and sign in with the configured HR account.
 # Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
+# Put GROQ_API_KEY (and optionally SECRET_KEY) in a .env file next to this one.
 services:
   db:
     image: pgvector/pgvector:pg16
